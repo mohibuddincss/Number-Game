@@ -1,16 +1,23 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html>
 <head>
  <meta charset="UTF-8">
  <meta name="viewport" content="width=device-width, initial-scale=1.0">
- <title>Number Game</title>
+ <link href="./src/output.css" rel="stylesheet">
 </head>
-<body>
- <h1>Chossing Number Game</h1>
- <input type="number" placeholder="Enter any Number you want" id="input">
- <button onclick="btnPlay()">Check</button>
 
- <div id="result"></div>
+<body class="bg-black text-white">
+ <div class="flex justify-center ali m-16 p-16">
+  <h1 class=" text-3xl font-bold ">Enter Any Number You Want</h1>
+ </div>
+ <div class="container flex flex-col justify-center">
+  <input class="border-2" type="number" placeholder="Enter Your Number" id="input">
+
+ </div>
+  <button class="text-center inline-block bg-red-950" onclick="inputBtn()">Check</button>
+ <h3 class="text-shadow-emerald-300 font-bold " id="result"></h3>
+
  <script src="./script.js"></script>
 </body>
+
 </html>
